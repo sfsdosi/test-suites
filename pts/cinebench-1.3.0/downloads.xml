@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!--Phoronix Test Suite v10.8.4-->
+<PhoronixTestSuite>
+  <Downloads>
+    <Package>
+      <URL>https://mx-app-blob-prod.maxon.net/mx-package-production/website/windows/maxon/cinebench/Cinebench2026_win_x86_64.zip</URL>
+      <MD5>7ef140a2636e79db3b80d04940103fa0</MD5>
+      <SHA256>7b48438e8e9fb7cc440478d18e30d3b3549379269359dab7f5ea77b36ca4cab1</SHA256>
+      <FileName>Cinebench2026_win_x86_64.zip</FileName>
+      <FileSize>2731636470</FileSize>
+      <PlatformSpecific>Windows</PlatformSpecific>
+      <Architecture>x86_64</Architecture>
+    </Package>
+    <Package>
+      <URL>https://mx-app-blob-prod.maxon.net/mx-package-production/website/windows/maxon/cinebench/Cinebench2026_win_arm64.zip</URL>
+      <MD5>85d4f049a18cfb63cadd20b9ebf0f98b</MD5>
+      <SHA256>c69ac2934fd8f1dd2609cf548dfc9eb1268d203087b85c1b0c2108c6e1dabf1b</SHA256>
+      <FileName>Cinebench2026_win_arm64.zip</FileName>
+      <FileSize>802786786</FileSize>
+      <PlatformSpecific>Windows</PlatformSpecific>
+      <Architecture>aarch64</Architecture>
+    </Package>
+    <Package>
+      <URL>https://mx-app-blob-prod.maxon.net/mx-package-production/website/macos/maxon/cinebench/Cinebench2026_macOS.dmg</URL>
+      <MD5>0f9d87b147594688672d6bd686469776</MD5>
+      <SHA256>c8b156354f027cc9488957ae4129b6229691ff59320fa272f133b7e4cfd9dd94</SHA256>
+      <FileName>Cinebench2026_macOS.dmg</FileName>
+      <FileSize>3183141404</FileSize>
+      <PlatformSpecific>MacOSX</PlatformSpecific>
+    </Package>
+  </Downloads>
+</PhoronixTestSuite>
